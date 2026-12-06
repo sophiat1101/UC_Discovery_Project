@@ -22,6 +22,7 @@ Source data from the Broad institute: https://singlecell.broadinstitute.org/sing
 
 ### Repository structure notes
 All AnnData objects can be downloaded from git release.
+Use venvs/full_requirements.txt to set up venv capable of running all pipeline steps. 
 
 ### AI Use Disclosure
 Claude AI (Claude) was used to support code generation and debugging. All code was reviewed and tested by the authors. All analyses, results and interpretations are our own. 
